@@ -1,0 +1,18 @@
+# Microblog
+
+Working through [The Flask Mega Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
+
+
+
+---
+
+We'll use a venv (*virtual environment*) to have a complete copy of the Python interpreter within our project, so we lessen the headaches regarding package versions and such.
+
+
+
+```python
+python3 -m venv venv
+
+# Then run this to start it up
+
+```
