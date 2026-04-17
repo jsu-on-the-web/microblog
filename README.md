@@ -17,3 +17,9 @@ python3 -m venv venv
 source venv/bin/activate
 ```
 With this we can install flask locally using the `pip install` command.
+
+You can run the flask server on any port using the `--port` command. 
+
+```python
+flask run --port 5001
+```
