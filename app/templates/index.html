@@ -1,9 +1,20 @@
 <!doctype html>
 <html>
 	<head>
-		{{ title }} - Microblog
+		{% if title %}
+		<title>{{ title }} - Microblog</title>
+		{% else %}
+		<title>Welcome to Microblog</title>
+		{% endif %}
 	</head>
 	<body>
 		<h1>Hello, {{user.username}}.</h1>
+		{% for post in posts %}
+		<article>
+			<p>
+				<strong>{{ post.author.username }}</strong> says: <br />{{ post.body }}
+			</p>
+		</article>
+		{% endfor %}
 	</body>
 </html>
