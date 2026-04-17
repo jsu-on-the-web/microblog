@@ -23,3 +23,7 @@ You can run the flask server on any port using the `--port` command.
 ```python
 flask run --port 5001
 ```
+
+With a `.flaskenv` file (`pip install python-dotenv`), you can persist environment vlues (like `FLASK_APP`). 
+
+Flask comes with **Jinja**, a HTML-based templating language. Stick your templates in a `templates` folder in your `app` directory.
