@@ -14,5 +14,6 @@ We'll use a venv (*virtual environment*) to have a complete copy of the Python i
 python3 -m venv venv
 
 # Then run this to start it up
-
+source venv/bin/activate
 ```
+With this we can install flask locally using the `pip install` command.
